@@ -1,0 +1,7 @@
+id=zygisk_floating_menu
+name=Zygisk Floating Overlay Menu
+version=v1.0
+versionCode=1
+author=Developer
+description=FUCKED BY RICH
+zygote=true
